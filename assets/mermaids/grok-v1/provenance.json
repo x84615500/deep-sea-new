@@ -1,0 +1,42 @@
+{
+  "green": {
+    "kind": "green",
+    "sourceSha256": "88928ce08ee6b7a1bf0cdcf770557cfa47fd0dfe50e1c63ef2058c949b1aeac3",
+    "sourceFps": 24.0,
+    "frames": 186,
+    "duration": 15,
+    "cell": [
+      480,
+      264
+    ],
+    "columns": 8,
+    "rows": 6,
+    "sheets": [
+      "green-swim-0.png",
+      "green-swim-1.png",
+      "green-swim-2.png",
+      "green-swim-3.png"
+    ],
+    "poster": "green-poster.png"
+  },
+  "black": {
+    "kind": "black",
+    "sourceSha256": "673f8929eb5bad5cad038ff8327c1ec5fda8550a043268e72b7146bbe399d2d7",
+    "sourceFps": 24.0,
+    "frames": 186,
+    "duration": 15,
+    "cell": [
+      480,
+      264
+    ],
+    "columns": 8,
+    "rows": 6,
+    "sheets": [
+      "black-swim-0.png",
+      "black-swim-1.png",
+      "black-swim-2.png",
+      "black-swim-3.png"
+    ],
+    "poster": "black-poster.png"
+  }
+}
